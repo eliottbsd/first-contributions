@@ -1473,3 +1473,4 @@ Maqsood Ansari
 - Areeba Adeen (https://github.com/AreebaAdeenMalik)
 - [HarshSingh] (https://github.com/HarshVileon)
 - [domenhribernik](https://github.com/domenhribernik)
+- [eliottbsd](https://github.com/eliottbsd/first-contributions)
